@@ -252,34 +252,6 @@
     margin: 12px 0;
   }
 
-  /* ── LINKEDIN COPY ── */
-  .linkedin-section {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 40px;
-    margin: 48px 0;
-  }
-  .linkedin-section h3 {
-    font-size: 20px;
-    font-weight: 700;
-    margin-bottom: 8px;
-  }
-  .linkedin-section .hint {
-    font-size: 13px;
-    color: var(--text-muted);
-    margin-bottom: 24px;
-  }
-  .linkedin-copy {
-    background: var(--surface-2);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 28px;
-    font-size: 15px;
-    line-height: 1.8;
-    white-space: pre-wrap;
-    color: var(--text);
-  }
 </style>
 </head>
 <body>
@@ -627,40 +599,6 @@
   </div>
 </section>
 
-<!-- ═══════════ LINKEDIN COPY ═══════════ -->
-<div class="linkedin-section">
-  <h3>LinkedIn Post Draft</h3>
-  <div class="hint">Copy-paste ready. Pair with screenshots of the charts above for maximum engagement.</div>
-  <div class="linkedin-copy">I benchmarked 12 small language models on real consumer hardware to see what's actually usable for local inference right now.
-
-Google's new Gemma 4 e4b (4 billion parameters) scored 68.8% on MMLU-Pro Computer Science. That beats the previous-generation Gemma 3 12B (63.9%), a model three times its size.
-
-What I tested:
-- 2 hardware configs: a CPU-only Ryzen 9 laptop and an RTX 5060 TI desktop
-- 12 models: Gemma 4, Gemma 3, Qwen 3.5, Nemotron, Ministral, Llama, and LFM
-- Benchmark: MMLU-Pro (harder than standard MMLU), 410 questions per model
-
-5 things that stood out:
-
-1. Gemma 4 is a generational leap. The e4b jumps +26 points over Gemma 3 at the same parameter count. The e2b (just 2B params) nearly matches Gemma 3 12B. Google's distillation approach is paying off.
-
-2. Nemotron 3 Nano deserves more attention. 66.1% accuracy, 93 tokens/sec, full benchmark done in 34 minutes. If you want speed and quality from 4B parameters, this NVIDIA model is hard to beat.
-
-3. Reliability matters as much as raw scores. The Qwen 3.5 models had random-guess rates of 67-98% because they couldn't consistently follow the structured answer format. Gemma, Nemotron, and Ministral all stayed under 10%. Instruction-following at small scale is a harder problem than people realize.
-
-4. You don't always need a GPU. Gemma 4 e2b runs at 26.5 tokens/sec on CPU alone, which is perfectly usable for interactive tasks. The accuracy difference between CPU and GPU was minimal (within 1-3 points). The GPU buys you speed, and lots of it, but the quality holds up on CPU.
-
-5. Best pick depends on your constraint:
-  - Best accuracy: Gemma 4 e4b
-  - Best speed + accuracy: Nemotron 3 Nano
-  - Best for minimal hardware: Gemma 4 e2b
-
-A $300 GPU and any of these top models gets you capable local inference with full privacy and zero API costs. The barrier to running useful AI locally keeps getting lower.
-
-Full interactive report with charts and methodology linked in the comments.
-
-#AI #LocalLLM #Gemma4 #EdgeAI #Benchmarks #MachineLearning</div>
-</div>
 
 <!-- ═══════════ METHODOLOGY ═══════════ -->
 <div class="methodology">
